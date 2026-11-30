@@ -1,0 +1,24 @@
+{
+  "name": "go-fiber-api",
+  "version": "1.0.0",
+  "description": "This API provides endpoints for managing student data. The following sections detail each endpoint's purpose, request method, URL, parameters, and expected responses.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raven870/fibre-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/raven870/fibre-backend/issues"
+  },
+  "homepage": "https://github.com/raven870/fibre-backend#readme",
+  "devDependencies": {
+    "@alibaba-group/open-code-review": "^1.12.13"
+  }
+}
